@@ -546,6 +546,11 @@ wget -O warp "https://raw.githubusercontent.com/alkhanet26/vpsfree/main/warp.sh"
 wget -O m-warp "https://raw.githubusercontent.com/alkhanet26/helvpn/main/menu/m-warp.sh" && chmod +x m-warp
 clear
 
+#Fix_xray
+chown -R www-data:www-data /var/log/xray
+chmod -R 755 /var/log/xray
+systemctl restart xray
+
 sleep 1
 yellow() { echo -e "\\033[33;1m${*}\\033[0m"; }
 yellow "xray/Vmess"
